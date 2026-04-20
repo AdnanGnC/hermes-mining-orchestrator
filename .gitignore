@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local config / state
+config.yaml
+*.sqlite3
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
