@@ -1,0 +1,25 @@
+mining:
+  coin: keryx
+  pool: stratum+tcp://eu.miningcrib.com:7212
+  wallet: keryx:qzz...your_wallet...9f5d
+  worker_prefix: vast
+  min_payout: 50
+
+vast_ai:
+  api_key: ${VAST_API_KEY}
+  max_bid_per_hour: 0.044
+  fleet_target: 2
+  preferred_gpus: [RTX_2080_Ti, RTX_3080_Ti, RTX_3090, RTX_4070_Ti]
+  exclude_gpus: [RTX_5060, RTX_5070, RTX_5080, RTX_5090]
+
+agent:
+  provider: mimo
+  model: mimo-v2.5-pro
+  base_url: https://platform.xiaomimimo.com/v1
+  api_key: ${MIMO_API_KEY}
+  poll_interval_minutes: 10
+  context_window_hours: 168
+
+alerts:
+  telegram_chat_id: ${TG_CHAT_ID}
+  on: [worker_dead, pool_dead, payout_received, strategy_changed]
